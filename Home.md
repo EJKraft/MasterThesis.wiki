@@ -2,4 +2,4 @@ Welcome to the MasterThesis wiki!
 
 
 ## Documentation
-[Bash Script](How To Use)
+[How to use OpenSMILE on multiple files](Bash Script)
