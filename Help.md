@@ -54,7 +54,7 @@ Calculates the statmodels `chi2_contingency()` for a given data frame (= data). 
 
 Using the frequency table chi2 statistics are computed. Furthermore the standardized residuals are calculated using the statsmodels Table parameter `Table.standardized_resids`. Together with the chi2 statistics the residuals and the frequency table are returned in a python list [chi2, fre_table, residuals].
 
-### chi2_post_hoc(fre_table, method, shouldPrint = False, calculateResiduals = False)
+### `chi2_post_hoc(fre_table, method, shouldPrint = False, calculateResiduals = False)`
 
 Using the returned frequency table of the above function `chi2()`, which is used as input in the post-hoc funtion, a chi2 post-hoc analysis is conducted. For this, all combinations are created and then tested using the `chi2_contingency()` function of statsmodels. For correction the statsmodels `multipletests()` is used. The parameter method resembles the method parameter of the `multipletests()` function where e.g. 'bonferroni' can be entered. If wanted the residuals are calculated for each combination for further analysis. The function returns either a 3d list [reject_list, corrected_p_vals, combinations] if no residuals are wished or a 4d list containing additional residuals.
 
