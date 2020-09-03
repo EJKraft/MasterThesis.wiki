@@ -1,0 +1,3 @@
+# OpenSMILE Plots
+
+This notebook plots the OpenSMILE data. First some plain plots using matplotlib are created, then distribution plots are computed using seaborn's `kdeplot()`, which is called in the Helper function `distPlots()`. Afterwards swarm plots are plotted using seaborn's `catplot()`, which is called in the Helper's `catPlot()`. Then pairplots are created using the seaborn function. Lastly boxPlots are created using seaborn's `boxplot()` function which is called in the Helper's `boxPlots()`.
